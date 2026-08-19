@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Philippines</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="bi bi-airplane"></i> Explore Philippines
+            </a>
+
+            <button class="navbar-toggler"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#categories">Categories</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+
+        <div id="carousel" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="boracay.avif"
+                        class="w-100"
+                        alt="Philippine Beach">
+
+                    <div class="carousel-caption">
+                        <h1>Discover the Philippines</h1>
+                        <p>Beautiful places, beaches, mountains and culture.</p>
+                        <a href="#gallery" class="btn btn-warning">
+                            Explore Gallery
+                        </a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="elnido.avif"
+                        class="w-100"
+                        alt="Philippine Nature">
+
+                    <div class="carousel-caption">
+                        <h1>Experience Nature</h1>
+                        <p>Discover the natural beauty of the Philippines.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images.jfif"
+                        class="w-100"
+                        alt="Travel">
+
+                    <div class="carousel-caption">
+                        <h1>Your Next Adventure</h1>
+                        <p>Find your next destination.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev"
+                    data-bs-target="#carousel"
+                    data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next"
+                    data-bs-target="#carousel"
+                    data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+
+    </header>
+
+    <section id="gallery">
+
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <h2>Philippine Destinations</h2>
+                <p>Explore beautiful destinations around the country.</p>
+            </div>
+
+            <div class="alert alert-primary text-center">
+                <i class="bi bi-info-circle"></i>
+                Click a destination to view more information.
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card destination-card">
+
+                        <img src="boracay.avif" alt="Boracay">
+
+                        <div class="card-body">
+                            <span class="badge bg-primary">Beach</span>
+                            <h5>Boracay</h5>
+                            <p>Famous for white sand beaches.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#boracayModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-3">
+                    <div class="card destination-card">
+                        <img src="palawan.avif" alt="Palawan">
+
+                        <div class="card-body">
+                            <span class="badge bg-success">Island</span>
+                            <h5>Palawan</h5>
+                            <p>Known for lagoons and clear waters.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#palawanModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-4 col-lg-3">
+                    <div class="card destination-card">
+                        <img src="banaue.avif" alt="Banaue">
+
+                        <div class="card-body">
+                            <span class="badge bg-warning">Mountain</span>
+                            <h5>Banaue</h5>
+                            <p>Home of the famous rice terraces.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#banaueModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 col-xl-3">
+                    <div class="card destination-card">
+                        <img src="chocolate-hills.avif" alt="Chocolate Hills">
+
+                        <div class="card-body">
+                            <span class="badge bg-danger">Nature</span>
+                            <h5>Chocolate Hills</h5>
+                            <p>A famous natural attraction in Bohol.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#chocolateModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card destination-card">
+
+                        <img src="mayon.avif" alt="Mayon Volcano">
+
+                        <div class="card-body">
+                            <span class="badge bg-dark">Volcano</span>
+                            <h5>Mayon Volcano</h5>
+                            <p>Known for its symmetrical cone.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#mayonModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-3">
+                    <div class="card destination-card">
+                        <img src="siargao.avif" alt="Siargao">
+
+                        <div class="card-body">
+                            <span class="badge bg-info">Surfing</span>
+                            <h5>Siargao</h5>
+                            <p>A popular surfing destination.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#siargaoModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-4 col-lg-6">
+                    <div class="card destination-card">
+                        <img src="baguio.avif" alt="Baguio">
+
+                        <div class="card-body">
+                            <span class="badge bg-secondary">Mountain</span>
+                            <h5>Baguio</h5>
+                            <p>A cool mountain destination.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#baguioModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 col-xl-3">
+                    <div class="card destination-card">
+                        <img src="vigan.avif" alt="Vigan">
+
+                        <div class="card-body">
+                            <span class="badge bg-success">Culture</span>
+                            <h5>Vigan</h5>
+                            <p>A historic city with Spanish architecture.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#viganModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card destination-card">
+                        <img src="elnido.avif" alt="El Nido">
+
+                        <div class="card-body">
+                            <span class="badge bg-primary">Beach</span>
+                            <h5>El Nido</h5>
+                            <p>Famous for lagoons and limestone cliffs.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#elnidoModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card destination-card">
+                        <img src="cebu.avif" alt="Cebu">
+
+                        <div class="card-body">
+                            <span class="badge bg-warning">Island</span>
+                            <h5>Cebu</h5>
+                            <p>Beaches, history and adventure.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#cebuModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-3 col-xl-2">
+                    <div class="card destination-card">
+                        <img src="coron.avif" alt="Coron">
+
+                        <div class="card-body">
+                            <span class="badge bg-info">Island</span>
+                            <h5>Coron</h5>
+                            <p>Beautiful lagoons and reefs.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#coronModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-6">
+                    <div class="card destination-card">
+                        <img src="intramuros.avif" alt="Intramuros">
+
+                        <div class="card-body">
+                            <span class="badge bg-dark">Culture</span>
+                            <h5>Intramuros</h5>
+                            <p>A historic walled city in Manila.</p>
+
+                            <button class="btn btn-primary"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#intramurosModal">
+                                View
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <div class="modal fade" id="boracayModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Boracay</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="boracay.avif"
+                        class="img-fluid rounded"
+                        alt="Boracay">
+
+                    <h4 class="mt-3">Boracay</h4>
+
+                    <p>
+                        Famous for its white sand beaches,
+                        clear water and relaxing island atmosphere.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="palawanModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Palawan</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="palawan.avif"
+                        class="img-fluid rounded"
+                        alt="Palawan">
+
+                    <h4 class="mt-3">Palawan</h4>
+
+                    <p>
+                        Known for beautiful lagoons,
+                        clear waters and stunning islands.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="banaueModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Banaue</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="banaue.avif"
+                        class="img-fluid rounded"
+                        alt="Banaue">
+
+                    <h4 class="mt-3">Banaue</h4>
+
+                    <p>
+                        Home of the famous Banaue Rice Terraces.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="chocolateModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Chocolate Hills</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="chocolate-hills.avif"
+                        class="img-fluid rounded"
+                        alt="Chocolate Hills">
+
+                    <h4 class="mt-3">Chocolate Hills</h4>
+
+                    <p>
+                        A famous natural attraction located in Bohol.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="mayonModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Mayon Volcano</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="mayon.avif"
+                        class="img-fluid rounded"
+                        alt="Mayon Volcano">
+
+                    <h4 class="mt-3">Mayon Volcano</h4>
+
+                    <p>
+                        Known for its beautiful symmetrical volcanic cone.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="siargaoModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Siargao</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="siargao.avif"
+                        class="img-fluid rounded"
+                        alt="Siargao">
+
+                    <h4 class="mt-3">Siargao</h4>
+
+                    <p>
+                        A popular destination known for surfing
+                        and island adventures.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="baguioModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Baguio</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="baguio.avif"
+                        class="img-fluid rounded"
+                        alt="Baguio">
+
+                    <h4 class="mt-3">Baguio</h4>
+
+                    <p>
+                        A cool mountain destination famous
+                        for its scenery.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="viganModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Vigan</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="vigan.avif"
+                        class="img-fluid rounded"
+                        alt="Vigan">
+
+                    <h4 class="mt-3">Vigan</h4>
+
+                    <p>
+                        A historic city known for Spanish-era architecture.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="elnidoModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">El Nido</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="elnido.avif"
+                        class="img-fluid rounded"
+                        alt="El Nido">
+
+                    <h4 class="mt-3">El Nido</h4>
+
+                    <p>
+                        Famous for lagoons, limestone cliffs
+                        and beautiful beaches.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="cebuModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Cebu</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+                    <img src="cebu.avif"
+                        class="img-fluid rounded"
+                        alt="Cebu">
+
+                    <h4 class="mt-3">Cebu</h4>
+
+                    <p>
+                        Known for beaches, history, food and adventure.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="coronModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Coron</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="coron.avif"
+                        class="img-fluid rounded"
+                        alt="Coron">
+
+                    <h4 class="mt-3">Coron</h4>
+
+                    <p>
+                        Known for beautiful lagoons, reefs
+                        and island scenery.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="intramurosModal" tabindex="-1">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Intramuros</h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img src="intramuros.avif"
+                        class="img-fluid rounded"
+                        alt="Intramuros">
+
+                    <h4 class="mt-3">Intramuros</h4>
+
+                    <p>
+                        A historic walled city located in Manila.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <section id="categories" class="bg-light">
+
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <h2>Categories</h2>
+                <p>Choose your favorite type of destination.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="category-box">
+                        <i class="bi bi-water"></i>
+                        <h4>Beaches</h4>
+                        <p>Relax on tropical beaches.</p>
+                        <span class="badge bg-primary">Beach</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="category-box">
+                        <i class="bi bi-tree"></i>
+                        <h4>Nature</h4>
+                        <p>Discover natural wonders.</p>
+                        <span class="badge bg-success">Nature</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="category-box">
+                        <i class="bi bi-building"></i>
+                        <h4>Culture</h4>
+                        <p>Experience Philippine history.</p>
+                        <span class="badge bg-warning">Culture</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="category-box">
+                        <i class="bi bi-signpost"></i>
+                        <h4>Adventure</h4>
+                        <p>Find exciting activities.</p>
+                        <span class="badge bg-danger">Adventure</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-12 col-lg-6">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=80"
+                        class="about-image"
+                        alt="Philippines">
+
+                </div>
+
+                <div class="col-12 col-lg-6">
+
+                    <h2>About Explore Philippines</h2>
+
+                    <p>
+                        Explore Philippines is a responsive gallery
+                        website showcasing beautiful tourist destinations
+                        across the country.
+                    </p>
+
+                    <div class="accordion" id="accordion">
+
+                        <div class="accordion-item">
+
+                            <h2 class="accordion-header">
+
+                                <button class="accordion-button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#mission">
+
+                                    Our Mission
+
+                                </button>
+
+                            </h2>
+
+                            <div id="mission"
+                                class="accordion-collapse collapse show"
+                                data-bs-parent="#accordion">
+
+                                <div class="accordion-body">
+
+                                    To inspire people to discover
+                                    the beauty and culture of the Philippines.
+                                    And many more things to explore in the Philippines.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="accordion-item">
+
+                            <h2 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#features">
+
+                                    Bootstrap Features
+
+                                </button>
+
+                            </h2>
+
+                            <div id="features"
+                                class="accordion-collapse collapse"
+                                data-bs-parent="#accordion">
+
+                                <div class="accordion-body">
+
+                                    Navbar, Grid, Cards, Carousel,
+                                    Modal, Buttons, Badges, Alert,
+                                    and Accordion.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact" class="bg-light">
+
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <h2>Contact Us</h2>
+                <p>Send us a message.</p>
+            </div>
+
+            <div class="row justify-content-center">
+
+                <div class="col-12 col-md-8">
+
+                    <form class="bg-white p-4 rounded shadow">
+
+                        <input
+                            type="text"
+                            class="form-control mb-3"
+                            placeholder="Full Name">
+
+                        <input
+                            type="email"
+                            class="form-control mb-3"
+                            placeholder="Email Address">
+
+                        <input
+                            type="text"
+                            class="form-control mb-3"
+                            placeholder="Subject">
+
+                        <textarea
+                            class="form-control mb-3"
+                            rows="5"
+                            placeholder="Message"></textarea>
+
+                        <button class="btn btn-primary">
+                            <i class="bi bi-send"></i>
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="container text-center">
+
+            <h5>
+                <i class="bi bi-airplane"></i>
+                Explore Philippines
+            </h5>
+
+            <p>
+                Discover the beauty of the Philippines.
+            </p>
+
+            <hr>
+
+            <p class="mb-0">
+                © 2026 Explore Philippines with LAGUA
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+</html>
+
